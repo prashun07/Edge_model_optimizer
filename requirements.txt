@@ -1,0 +1,11 @@
+# Install with: pip install -e ".[dev]" or pip install -r requirements.txt
+torch>=2.0
+torchvision>=0.15
+onnx>=1.14
+onnxscript>=0.1
+onnxruntime>=1.16
+numpy>=1.24
+pillow>=10.0
+pytest>=7.0
+matplotlib>=3.7
+jupyter>=1.0
